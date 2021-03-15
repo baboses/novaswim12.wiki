@@ -1,0 +1,3 @@
+Trends are changing every day and it’s our duty to keep you updated about all dressing trends. Mastering fashion trends in everyday clothes can be difficult enough, but when you consider that it’s just one square foot of fabric covering your modesty, <a href="https://www.novaswimwear.com/mens-swimwear/male-jammers/"> mens jammers</a> has to say more about you per inch than any other garment. Jammers Jeans Men’s Training and Racing Swimwear
+Male Knee length swimwear, jammers, great for Racing and Training. These Chlorine Resistant Australian Made swimmers are built with performance in mind. They are becoming part of the PRO-surfing kit. Nova Swimwear jammers are a very comfortable fit for hours of wearing.
+https://www.novaswimwear.com/
