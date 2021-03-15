@@ -1,0 +1,3 @@
+The Nova Swimwear brand will look trendy and adorable on your curvy body. <a href="https://www.novaswimwear.com/">swimwear australia</a>
+ is mastering and leading the fashion trends all over the Australia. All our swimsuits are made from the WORLD’S best Chlorine Resistant Polyester fabric. The swimsuits have Color Retention Technology and the best available stretch and retention qualities. The fabric is rip stop and are super hard wearing. If you look after your Nova Swimwear swimsuits by washing them in fresh water with a washing detergent, they will last you for a very long time. We have designed and tailored custom swimsuits by putting our clients’ needs and quality in mind.
+https://www.novaswimwear.com/
